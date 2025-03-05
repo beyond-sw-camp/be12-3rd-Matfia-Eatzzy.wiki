@@ -1,1 +1,1 @@
-시스템 아키텍처 구조
+![Eatzzy-Matfia](https://github.com/user-attachments/assets/3ef13168-54ae-41cc-b0f4-616c0afc4b6b)
